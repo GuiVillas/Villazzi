@@ -157,3 +157,4 @@ Para **adicionar/remover categorias**, edite `src/utils/ticketConfig.js`:
 | Comandos não aparecem | Verifique o `GUILD_ID` no `.env` |
 | Canal não criado na categoria | Verifique o `TICKET_CATEGORY_ID` |
 | Bot offline | Verifique o `TOKEN` |
+"# Villazzi" 
